@@ -32,7 +32,7 @@
         <!-- 与 spring-modulith-core 2.1.0 自带的版本一致，见 D-031。 -->
         <archunit.version>1.5.1</archunit.version>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
-        <maven-surefire-plugin.version>3.6.1</maven-surefire-plugin.version>
+        <maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
         <!-- 上下文层禁止依赖 Spring AI（#145，见 backend/contexts/pom.xml）。 -->
         <maven-enforcer-plugin.version>3.7.0</maven-enforcer-plugin.version>
         <!-- 复杂度门禁（#199，D-067）：只开两条规则，版本与 domain-forge 一致。 -->
